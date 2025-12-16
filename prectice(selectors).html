@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* universal selector */
+        *{
+            margin: 0px;
+            padding: 0px;
+        }
+        /* tag selector */
+h1{
+    background-color: blueviolet;
+    color: white;
+}
+
+/* id selector */
+#h2-id{
+    background-color: cadetblue;
+    border: 2px solid pink;
+}
+
+.h3-class{
+    background-color: crimson;
+    color: white;
+}  
+.p-class{
+    background-color: red;
+}
+/* attribute selector */
+input[name="username"]{
+   background-color: aqua;
+}
+/* descendent selector */
+ul li{
+    color: red;
+  }
+  ol li{
+    color: pink;
+  }
+  div  div p{
+    background-color: antiquewhite;
+    color: rgb(145, 96, 33);
+  }
+    </style>
+</head>
+<body>
+    <h1>Lorem, ipsum dolor.</h1>
+    <h2 id="h2-id">Lorem, ipsum dolor.</h2>
+    <h3 class="h3-class">Lorem, ipsum dolor.</h3>
+
+    <p class="p-class">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas, quo.</p>
+    <hr>
+    <p  class="p-class">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quas, animi.</p>
+    <hr>
+    <p  class="p-class">Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi, assumenda.</p> -->
+
+
+     <div >
+        <div>
+            <p>Lorem, ipsum.</p>
+        </div>
+      
+
+
+         <label for="">username</label>
+        <input type="text" name="username">
+        <label for=""> email</label>
+        <input type="email"> 
+
+       
+    </div>
+</body>
+</html>

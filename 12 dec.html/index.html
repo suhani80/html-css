@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+             padding: 10px; 
+            /* margin: 20px; */
+            background-color: rgb(255, 255, 255);
+        }
+        h1{
+            margin-bottom: 20px;
+            color: black;
+        }
+        .gallery-container{
+                    display: grid;
+                    grid-template-columns: auto auto auto auto;
+                    margin: 10px;
+                   grid-auto-rows: 200px;
+                  grid-gap: 7px;
+                    padding: 20px;
+
+        }
+        .gallery-item{
+            position: relative;
+            overflow: hidden;
+            min-height: 150px;
+            min-width: 150px;
+            border-radius: 10px;
+        }
+.gallery-item:hover img{
+    transform: scale(1.1);
+    width: 150px;
+    /* gap: 20px; */
+}
+.item1{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    min-height: 200px;
+    /* min-width: ; */
+  
+}
+    </style>
+</head>
+<body>
+    <h1>responsiv grid gellery</h1>
+    <div class="gallery-container"> 
+        <div class="gallery-item"><img src="../image5.jpg" alt="logo"></div>
+          <div class="gallery-item"><img src="../image5.jpg" alt="logo"></div>
+            <div class="gallery-item"><img src="../image5.jpg" alt="logo"></div>
+              <div class="gallery-item"><img src="../image5.jpg" alt="logo"></div>
+
+
+                <div class=" gallery-item item1"><img src="./image.png" alt="logo"></div>
+                  <div class="gallery-item"><img src="../image5.jpg" alt="logo"></div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      *{
+       margin: 0%;
+       padding: 0%;
+       box-sizing: border-box;
+      }
+      h1{
+         text-align: center;
+        margin: 20px;
+        text-decoration: underline;
+        font-weight: bolder;
+      }
+      .gallery{
+        display: flex;
+        gap: 5px;
+        flex-wrap: wrap;
+        flex: 1;
+        justify-content: space-around;
+       
+        
+      }
+      .gallery img{
+        height: 300px;
+        width: 350px;
+       
+        border-radius: 10px;
+         box-shadow: 5px 5px 5px rgba(59, 58, 58, 0.7);
+                
+    }
+    h2{
+        text-align: center;
+        padding: 10px;
+    }
+     .boll{
+        display: inline-block;
+        height: 20px;
+        width: 20px;
+        background-color: palevioletred;
+        border-radius: 50px;
+        margin-right: 3px;
+        animation: boll 8s linear 0s infinite alternate both;
+        animation-play-state: running;
+     }
+     @keyframes boll{
+        0%{transform: translateX(0vw); background-color: palevioletred;}
+        20%{transform: translateX(20vw); background-color: saddlebrown;}
+        40%{transform: translateX(40vw); background-color:red;}
+        60%{transform: translateX(60vw); background-color: blue;}
+        80%{transform: translateX(80vw); background-color: yellowgreen;}
+        100%{transform: translateX(100vw); background-color: cornflowerblue;}
+     }
+     .scrollable img{
+        height: 300px;
+        width: 350px;
+        border-radius: 20px ;
+        object-fit: cover;
+        padding: 5px;
+        box-shadow: 4px 4px 4px rgba(59, 58, 58, 0.7);
+     }
+     .scrollable::-webkit-scrollbar{
+        display: none;
+     }
+     .scrollable{
+        display: flex;
+        gap: 8px;
+        overflow-x: scroll;
+        border-top: 3px solid black;
+     }
+      
+    </style>
+</head>
+<body>
+     <div class="container">
+        <h1>responsiv photo gallery</h1>
+      <div class="gallery">
+         <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470" alt="photo1">
+                  <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="">
+                  <img src="https://images.unsplash.com/photo-1482192596544-9eb780fc7f66" alt="">
+                  <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="">
+                  <img src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b" alt="">
+                  <img src="https://images.unsplash.com/photo-1508057198894-247b23fe5ade" alt="">
+                  <img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad" alt="">
+                  <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa" alt="">
+      </div>
+  
+    <h2>photo gellery</h2>
+    <div class="boll"></div>
+    <div class="boll"></div>
+    <div class="boll"></div>
+
+    <div class="scrollable">
+       <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6" alt="">
+                  <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e" alt="">
+                  <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e" alt="">
+                  <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131" alt="">
+                  <img src="https://images.unsplash.com/photo-1508672019048-805c876b67e2" alt="">
+                  <img src="https://images.unsplash.com/photo-1456926631375-92c8ce872def" alt="">
+                  <img src="https://images.unsplash.com/photo-1493238792000-8113da705763" alt="">
+                  <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8" alt="">
+    </div>
+  </div>
+</body>
+</html>

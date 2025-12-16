@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- internal css -->
+   <style>
+    /* universal selector  */
+    *{
+        background-color: rgb(190, 184, 177);
+    }
+    /* element selectoe  */
+     h1{
+    background-color: aqua;
+    border: 2px solid black;
+}
+/* class selector  */
+.suhani{
+    background-color: blue;
+    color: antiquewhite;
+}
+/* id selector */
+#h3-id{
+    background-color: antiquewhite;
+    border: 2px solid black;
+}
+/* descendant selector  */
+ul li{
+   color: blue;
+   border: 2px solid black  ;
+}
+/* attribute selector */
+input[type=text]{
+    background-color: aqua;
+}
+/* psuedo selector */
+
+p::first-letter{
+    font-weight: bold;
+    color: blue;
+}
+
+   </style>
+</head>
+
+<body>
+    <h1>html tag</h1>
+    <p>Lorem ipsum dolor sit amet.</p>
+    <h2 class="suhani">css tag</h2>
+     <h3 id="h3-id">html tag</h3>
+    <ul>
+        <li>html tag</li>
+        <li>css tag</li>
+    </ul>
+    <center>
+    <label for="username">USERNAME</label>
+    <input type="text">
+</center> 
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* .box{
+            right: 10px;
+           
+            padding: 30px;
+            top: 30px;
+            background-color: chartreuse;
+            position: relative;
+            margin: 50px;
+
+        } */
+        .sticky{
+             top: 0%;
+             right: 10px;
+             position: sticky;
+             background-color: brown;
+             padding: 10px;
+        }
+       .p1{
+        top: 500px;
+        padding: 10px;
+        margin: 300px;
+
+       }
+        .static{
+         position: static;
+         background-color: aqua;
+         padding: 10px;
+         top: 0%;
+         right: 10px;
+        }
+       .relative{
+        position: relative;
+        background-color: chartreuse;
+        padding: 10px;
+        top: 0%;
+        right: 10px;
+       }
+      
+       }
+.absolute{
+    position: absolute;
+    background-color: rgb(59, 34, 169);
+        padding: 5px;
+        top: 0%;
+        right: 5px;
+}
+.box{
+    width: 200px;
+    height: 80px;
+    /* background-color: chocolate; */
+    margin-bottom: 20px;
+    border: 2px solid rgb(59, 34, 169);
+
+}
+.scroll{
+    overflow: scroll;
+}
+.hidden{
+    overflow: hidden;
+}
+.auto{
+    overflow: auto;
+}
+
+    </style>
+</head>
+<body> 
+    <h1>sticky example</h1>
+
+   
+    <div class="sticky"><p>Lorem ipsum dolor sit.</p>
+    </div>
+    <div class="static"><p>Lorem ipsum dolor sit amet.</p></div>
+    <div class="relative"> <p>Lorem ipsum dolor sit.</p></div>
+<div class="fixed"><p>Lorem ipsum dolor sit amet.</p></div>
+<div class="absolute"><p>Lorem ipsum dolor sit.</p></div>
+    <div class="p1"><p>Lorem ipsum dolor sit amet.</p></div>
+    <div class="box"><b>Lorem ipsum dolor sit amet.</b>Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis!</div>
+    <div class="box scroll"><b>Lorem, ipsum dolor.</b>Lorem ipsum dolor sit amet consectetur adipisicing. </div>
+<div class="box scroll"><b>Lorem ipsum dolor sit amet.</b>Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis!</div>
+    <div class="box hidden"><b>Lorem ipsum dolor sit amet.</b>Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis!</div>
+<div class="box auto"><b>Lorem ipsum dolor sit amet.</b>Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis!</div>
+
+</body>
+
+</html>

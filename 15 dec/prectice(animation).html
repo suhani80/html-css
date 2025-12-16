@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+       .box{
+        display:inline-block;
+        background-color: brown;
+        border-radius: 50px;
+       
+        height: 20px;
+        width: 20px;
+        margin-right:  4px;
+        animation:box 5s linear 0s alternate infinite both;
+        /* animation-duration:0s;
+        animation-delay: 5s;
+        animation-direction: alternate;
+        animation-iteration-count: infinite;
+        animation-fill-mode: both; */
+        animation-play-state: running;
+        
+       }
+       @keyframes box{
+          0%{transform: translateX(0vw); background-color: brown;}
+          50%{transform: translateX(50vw); background-color: yellow;}
+          100%{transform: translateX(100vw); background-color: teal;}
+       }
+    </style>
+</head>
+<body>
+    
+    <div class="box"></div>
+     <div class="box"></div>
+      <div class="box"></div>
+     
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            text-align: center;
+        }
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .gridcontainer{
+            display:inline-grid;
+            grid-template-columns:repeat(3, 2fr);
+            gap: 5px;
+            color: cadetblue;
+            background-color: aqua;
+            border: 2px solid black;
+            width: 350px;
+             /* align-items: stretch;  stays inside border */
+    grid-auto-rows: 100px; /* each row same height */
+
+z
+        }
+        .box{
+            border: 2px solid red;
+           height: 100px;
+        }
+        .grid{
+            display: grid;
+           
+        }
+        .box1{
+            grid-column-start: 1;
+            grid-column-end: 3;
+        }
+.box6{
+    grid-row: 2 / span 2;
+}
+.box3{
+     grid-row-start: 1;
+     grid-row-end: 3;
+}
+
+
+    </style>
+</head>
+<body>
+    <div class="gridcontainer">
+        <div class="box box1">grid 1</div>
+        <!-- <div class="box box2">grid 2</div> -->
+        <div class="box box3">grid 3</div>
+        <div class="box">grid 4</div>
+        <div class="box">grid 5</div>
+        <!-- <div class="box box6">grid 6</div> -->
+        <div class="box">grid 7</div>
+        <div class="box">grid 8</div>
+        <!-- <div class="box">grid 9</div> -->
+    </div>
+</body>
+</html>
