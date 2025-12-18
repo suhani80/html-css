@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+
+        }
+        .container{
+           border: 2px solid blue;
+           display: flex;
+           height: 80vh;
+           /* horizontali set krne ke liye */
+            /* justify-content: center;   */
+            /* align-items:center;  */
+            /* flex-direction: column; */
+            /* flex-direction: column-reverse; */
+            /* flex-direction: row; */
+            flex-wrap: wrap;
+            /* align-content:flex-start; */
+            /* flex-flow: row wrap; */
+            /* gap: 3px; */
+            /* gap: row gap, column gap; */
+            /* there is no justify-items in flexbox */
+
+        }
+        .item{
+            flex-grow: 1;
+            height: 40px;
+            width: 40px;
+            background-color: violet;
+            margin: 6px;
+            border: 2px solid rgb(157, 103, 162);
+        }
+        .item1{
+            flex-grow: 4;
+            align-self: flex-start;
+        }
+    </style>
+</head>
+<body>
+    <main>
+    <div class="container">
+        <div class="item item1">1</div>
+        <div class="item">2</div>
+        <div class="item">3</div>
+        <!-- <div class="item"></div>
+        <div class="item"></div>
+          <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+          <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div> -->
+       
+    </div>
+    </main>
+</body>
+</html>
